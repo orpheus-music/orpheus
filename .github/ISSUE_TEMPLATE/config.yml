@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Get help or report a bug
+    url: https://orpheusbot.app/discord/github
+    about: The support server is where questions and bug reports are answered.
+  - name: Troubleshooting
+    url: https://orpheusbot.app/docs/troubleshooting
+    about: No sound, songs that don't start, and other common problems.
+  - name: Status
+    url: https://orpheusbot.app/status
+    about: See if something is down right now.
